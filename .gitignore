@@ -15,3 +15,5 @@ data/processed/*
 !data/processed/.gitkeep
 .maintrack_cache/
 *.log
+
+.ruff_cache/
