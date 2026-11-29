@@ -1,0 +1,16 @@
+{
+  "data_dir": "data/raw",
+  "output_dir": "outputs",
+  "company": "Northfield Process Industries",
+  "author": "Reliability Engineering",
+  "title": "Maintenance Data Verification & Technical Documentation",
+  "seed": 42,
+  "date_dayfirst": false,
+  "thresholds": {
+    "max_labor_hours": 24.0,
+    "max_cost": 500000.0,
+    "stale_days": 400,
+    "pm_grace_days": 7,
+    "repeat_failure_window_days": 30
+  }
+}
